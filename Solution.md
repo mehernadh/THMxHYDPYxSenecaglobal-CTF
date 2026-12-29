@@ -1,6 +1,17 @@
 # THMxHYDPYxSenecaglobal CTF Challenge Writeup
 
-## Silent Loader
+## Challenges
+
+1. [Silent Loader](#challenge-1)
+2. [Container Breakout](#challenge-2)
+3. [Public Exposure](#challenge-3)
+4. [Over-Permissive Lambda Role](#challenge-4)
+
+---
+
+<a id="challenge-1"></a>
+
+## Challenge 1 · Silent Loader
 
 **Challenge Description:** The welcome page looks innocent with just a plain, static site. But you're no beginner. You know better. The quietest places often hide the loudest secrets. The developer thought he was too clever. He didn't leave anything in the page… or so he claims.
 
@@ -50,7 +61,9 @@ console.log("Hint: Curious minds open the console…");
 
 ---
 
-## Container Breakout
+<a id="challenge-2"></a>
+
+## Challenge 2 · Container Breakout
 
 **Challenge Description:** You've landed in a restricted containerized environment. Your goal is to explore the container, identify weaknesses, and retrieve the flag stored on the host machine (or at least simulate that attack path).
 
@@ -121,7 +134,9 @@ Hurray we acquired the flag `THMxHYDPY{c0nta1n3r_br34k0ut_succ3ss}`
 
 ---
 
-## Public Exposure
+<a id="challenge-3"></a>
+
+## Challenge 3 · Public Exposure
 
 An old storage box was left wide open by accident. It's running on a dusty service from the early 2000s that most people don't pay attention to anymore. Someone might have dropped a CTFShare file they shouldn't have.
 
@@ -159,7 +174,9 @@ Before diving into the challenge, make sure you have the following tools or know
 
 ---
 
-## Over-Permissive Lambda Role
+<a id="challenge-4"></a>
+
+## Challenge 4 · Over-Permissive Lambda Role
 
 You've landed inside a Lambda function that seems innocent at first glance but don't let it fool you. Its permissions stretch far beyond what a simple function should have. Someone clearly forgot to lock it down after testing.
 
